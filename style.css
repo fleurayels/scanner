@@ -1,0 +1,130 @@
+body {
+    font-family: Consolas, monospace;
+    background-color: #551452;
+    color: white;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #551452,
+        #874ba1,
+        #2c0b36
+    );
+}
+
+/* ===== MENU BAR ===== */
+.menu {
+    background: #36213c;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu span {
+    margin: 5px 15px;
+    cursor: pointer;
+}
+
+.menu span:hover {
+    color: rgb(205, 49, 229);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    padding: 40px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* tengah vertikal */
+    align-items: center;       /* tengah horizontal */
+    min-height: 80vh;          /* tinggi layar */
+}
+
+/* INPUT AREA */
+.run-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; /* ⭐ penting untuk mobile */
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+    max-width: 100%; /* ⭐ agar tidak keluar layar */
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: rgb(230, 129, 246);
+    border: none;
+}
+
+/* RESULT BOX */
+.result {
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ========================= */
+/* 📱 MOBILE VERSION */
+/* ========================= */
+@media (max-width: 768px) {
+
+    .container {
+        padding: 20px;
+        min-height: 80vh;
+        justify-content: center;
+    }
+
+    .run-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+    input {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .result {
+        font-size: 18px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu span {
+        margin: 8px 0;
+    }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Scientific Number Scanner</title>
+
+<!-- HUBUNGKAN CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <span>File</span>
+    <span>Edit</span>
+    <span onclick="cekAngka()">Run</span>
+    <span onclick="about()">About</span>
+</div>
+
+<div class="container">
+
+    <h2>Scientific Number Scanner</h2>
+
+    <div class="run-area">
+        <label>Input :</label>
+        <input type="text" id="inputAngka" placeholder="Masukkan angka ilmiah">
+        <button onclick="cekAngka()">Run</button>
+    </div>
+
+    <div class="result">
+        Result : <span id="hasil">-</span>
+    </div>
+
+</div>
+
+<div class="footer">
+    Michelia Injilia Sonambela | Sistem Informasi B | 241011060039
+</div>
+
+<!-- HUBUNGKAN JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
